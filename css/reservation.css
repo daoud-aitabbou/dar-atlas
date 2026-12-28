@@ -1,0 +1,138 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fbf6ef;
+  font-family: Arial, sans-serif;
+  color: #3d3a36;
+}
+
+.barre {
+  display: flex;
+  background: #a74728;
+  color: white;
+  padding: 15px 5%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.lgo h1 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 25px;
+}
+
+.lgo p {
+  margin: 4px 0;
+  font-size: 13px;
+}
+
+.menu1 a {
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+}
+
+.conteneur {
+  width: 70%;
+  margin: 35px auto 150px;
+}
+
+.grand-titre {
+  color: #a74728;
+  font-family: Georgia, serif;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.tt {
+  font-size: 15px;
+}
+
+.info-gauche {
+  background: white;
+  padding: 20px;
+  margin-top: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.form1 label {
+  display: block;
+  margin: 8px 0;
+  font-weight: bold;
+}
+
+.ch {
+  width: 100%;
+  padding: 9px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.ligne {
+  display: flex;
+  gap: 10px;
+}
+
+.ligne div {
+  flex: 1;
+}
+
+.trois {
+  margin-top: 8px;
+}
+
+fieldset {
+  margin-top: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 10px;
+}
+
+legend {
+  font-weight: bold;
+}
+
+.form1 .choix {
+  display: inline-block;
+  font-weight: normal;
+  margin: 4px 10px 4px 0;
+}
+
+.anniv {
+  margin: 15px 0;
+}
+
+.anniv input {
+  margin-right: 5px;
+}
+
+.btn {
+  background: #317565;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+.menu1 a:hover {
+  background: #8f351d;
+}
+
+.menu1 .active {
+  background: #8f351d;
+}
+
+footer {
+  background: #292929;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  line-height: 1.6;
+}
