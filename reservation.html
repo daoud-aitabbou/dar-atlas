@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dar Atlas - Réservation</title>
+  <link rel="stylesheet" href="css/reservation.css">
+</head>
+<body>
+  <header class="barre">
+    <div class="lgo">
+      <h1>Dar Atlas</h1>
+      <p>La cuisine marocaine comme à la maison</p>
+    </div>
+    <nav class="menu1">
+      <a href="index.html">Accueil</a>
+      <a href="menu.html">La carte</a>
+      <a class="active" href="reservation.html">Réservation</a>
+    </nav>
+  </header>
+
+  <main class="conteneur">
+    <h2 class="grand-titre">Réserver une table</h2>
+    <p class="tt">Remplissez le formulaire, nous vous confirmons la réservation par téléphone.</p>
+
+    <div class="info-gauche">
+      <form class="form1">
+        <label>Nom complet</label>
+        <input class="ch" type="text" placeholder="Ex. Amina Benali">
+
+        <div class="ligne">
+          <div>
+            <label>Téléphone</label>
+            <input class="ch" type="tel" placeholder="06 00 00 00 00">
+          </div>
+          <div>
+            <label>E-mail</label>
+            <input class="ch" type="email" placeholder="nom@exemple.ma">
+          </div>
+        </div>
+
+        <div class="ligne trois">
+          <div>
+            <label>Date</label>
+            <input class="ch" type="date">
+          </div>
+          <div>
+            <label>Heure</label>
+            <input class="ch" type="time">
+          </div>
+          <div>
+            <label>Nombre de personnes</label>
+            <input class="ch" type="number" min="1" value="2">
+          </div>
+        </div>
+
+        <fieldset>
+          <legend>Emplacement</legend>
+          <label class="choix"><input type="radio" name="place" checked> En salle</label>
+          <label class="choix"><input type="radio" name="place"> En terrasse</label>
+        </fieldset>
+
+        <label class="anniv"><input type="checkbox"> C'est un anniversaire</label>
+        <label>Remarques</label>
+        <textarea class="ch" rows="4" placeholder="Allergies, chaise bébé..."></textarea>
+        <button class="btn" type="submit">Réserver</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    Dar Atlas — 12, avenue Hassan II, Azilal<br>
+    © 2026 — Réalisé par [Nom 1] et [Nom 2]
+  </footer>
+</body>
+</html>
